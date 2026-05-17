@@ -1,0 +1,8 @@
+{
+  "name": "Chronos Admin",
+  "description": "A premium minimal ecommerce dashboard for high-end watch and fashion stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
